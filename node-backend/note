@@ -1,0 +1,26 @@
+node-backend/
+│
+├── config/
+│   └── db.js                 (keep your existing)
+│
+├── controllers/
+│   └── authController.js
+│
+├── middleware/
+│   └── authMiddleware.js
+│
+├── models/
+│   ├── User.js
+│   ├── restaurants.js        (keep existing)
+│   └── cityRestaurants.js    (keep existing)
+│
+├── routes/
+│   ├── authRoutes.js
+│   └── restaurantRoutes.js   (updated to protect routes)
+│
+├── utils/
+│   └── generateToken.js
+│
+├── .env                      (updated)
+├── index.js                  (updated)
+└── package.json
